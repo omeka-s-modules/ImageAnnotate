@@ -41,7 +41,7 @@ class ImageAnnotateMedia extends AbstractBlockLayout implements TemplateableBloc
         $view->headScript()->appendFile($view->assetUrl('js/image-annotate/block-layout.js', 'ImageAnnotate'));
     }
 
-    public function form(PhpRenderer $view, SiteRepresentation $site, SitePageRepresentation $page = null, SitePageBlockRepresentation $block = null)
+    public function form(PhpRenderer $view, SiteRepresentation $site, ?SitePageRepresentation $page = null, ?SitePageBlockRepresentation $block = null)
     {
         $data = $this->getBlockData($block);
         $attachments = $block ? $block->attachments() : [];

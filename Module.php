@@ -206,6 +206,9 @@ SQL;
         $media = $event->getParam('response')->getContent();
 
         $annotations = $requestData['image_annotate_annotations'][$media->getId()] ?? null;
+        if (!is_string($annotations)) {
+            return;
+        }
         $annotations = json_decode($annotations, true);
         if (!is_array($annotations)) {
             return;
