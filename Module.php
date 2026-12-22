@@ -29,17 +29,17 @@ CREATE TABLE image_annotate_media (id INT UNSIGNED AUTO_INCREMENT NOT NULL, medi
 ALTER TABLE image_annotate_media ADD CONSTRAINT FK_B55D6BEAEA9FDD75 FOREIGN KEY (media_id) REFERENCES media (id) ON DELETE CASCADE;
 SQL;
         $conn = $services->get('Omeka\Connection');
-        $conn->exec('SET FOREIGN_KEY_CHECKS=0;');
-        $conn->exec($sql);
-        $conn->exec('SET FOREIGN_KEY_CHECKS=1;');
+        $conn->executeStatement('SET FOREIGN_KEY_CHECKS=0;');
+        $conn->executeStatement($sql);
+        $conn->executeStatement('SET FOREIGN_KEY_CHECKS=1;');
     }
 
     public function uninstall(ServiceLocatorInterface $services)
     {
         $conn = $services->get('Omeka\Connection');
-        $conn->exec('SET FOREIGN_KEY_CHECKS=0;');
-        $conn->exec('DROP TABLE IF EXISTS image_annotate_media;');
-        $conn->exec('SET FOREIGN_KEY_CHECKS=1;');
+        $conn->executeStatement('SET FOREIGN_KEY_CHECKS=0;');
+        $conn->executeStatement('DROP TABLE IF EXISTS image_annotate_media;');
+        $conn->executeStatement('SET FOREIGN_KEY_CHECKS=1;');
     }
 
     public function attachListeners(SharedEventManagerInterface $sharedEventManager)
