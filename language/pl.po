@@ -1,0 +1,75 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Tomasz Sopylo <tomasz@sopylo.pl>, 2026
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 20:26-0500\n"
+"PO-Revision-Date: 2024-07-16 18:03+0000\n"
+"Last-Translator: Tomasz Sopylo <tomasz@sopylo.pl>, 2026\n"
+"Language-Team: Polish (https://app.transifex.com/omeka/teams/14184/pl/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pl\n"
+"Plural-Forms: nplurals=4; plural=(n==1 ? 0 : (n%10>=2 && n%10<=4) && (n%100<12 || n%100>14) ? 1 : n!=1 && (n%10>=0 && n%10<=1) || (n%10>=5 && n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
+
+#: Module.php:110
+msgid "Image annotations"
+msgstr "Adnotacje obrazów"
+
+#: Module.php:162 view/common/block-layout/image-annotate-asset-form.phtml:14
+#: view/common/block-layout/image-annotate-media-form.phtml:10
+msgid "Annotate image"
+msgstr "Oznacz obraz"
+
+#: view/common/image-annotate.phtml:41
+msgid "Reset annotations"
+msgstr "Zresetuj adnotacje"
+
+#: view/common/resource-page-block-layout/image-annotate-media.phtml:20
+msgid "View without annotations"
+msgstr "Widok bez adnotacji"
+
+#: view/common/resource-page-block-layout/image-annotate-media.phtml:21
+msgid "View annotations"
+msgstr "Zobacz adnotacje"
+
+#: src/Site/BlockLayout/ImageAnnotateAsset.php:24
+msgid "Image annotate asset"
+msgstr "Zasób adnotacji obrazu"
+
+#: src/Site/BlockLayout/ImageAnnotateMedia.php:31
+msgid "Image annotate media"
+msgstr "Annotacja obrazu mediów"
+
+#: src/Site/BlockLayout/ImageAnnotateMedia.php:71
+msgid "Display title"
+msgstr "Wyświetl tytuł"
+
+#: src/Site/BlockLayout/ImageAnnotateMedia.php:72
+msgid "No title"
+msgstr "Brak tytułu"
+
+#: src/Site/BlockLayout/ImageAnnotateMedia.php:74
+msgid "Item title"
+msgstr "Tytuł przedmiotu"
+
+#: src/Site/BlockLayout/ImageAnnotateMedia.php:75
+msgid "Media title"
+msgstr "Tytuł mediów"
+
+#: src/Site/ResourcePageBlockLayout/ImageAnnotateItem.php:19
+msgid "Media embeds (with image annotations)"
+msgstr "Osadzenia mediów (z adnotacjami obrazów)"
+
+#: src/Site/ResourcePageBlockLayout/ImageAnnotateMedia.php:19
+msgid "Media render (with image annotations)"
+msgstr "Renderowanie mediów (z adnotacjami obrazów)"
