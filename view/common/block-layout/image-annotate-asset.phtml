@@ -12,5 +12,5 @@ echo $this->partial('common/image-annotate', [
 ?>
 
 <?php if ($caption): ?>
-<div class="caption"><?php echo $caption; ?></div>
+<div class="caption"><?php echo $this->escapeHtml($caption); ?></div>
 <?php endif; ?>

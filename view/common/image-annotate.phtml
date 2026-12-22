@@ -1,4 +1,30 @@
 <?php
+// Show only rectangle annotations, the one kind the editor draws. Any other
+// shape is SVG markup, which the annotation library adds to the page.
+$rectangles = [];
+foreach ($annotations ?? [] as $annotation) {
+    if (!is_array($annotation)) {
+        continue;
+    }
+    $selector = $annotation['target']['selector'] ?? null;
+    if (!is_array($selector)) {
+        continue;
+    }
+    if ('FragmentSelector' !== ($selector['type'] ?? null)) {
+        continue;
+    }
+    if (!is_string($selector['value'] ?? null)) {
+        continue;
+    }
+    // For example "xywh=percent:10,10,30,30". The library reads the numbers
+    // with parseFloat(), so nothing in this text reaches the page.
+    if (!preg_match('/^xywh=(pixel:|percent:)?[0-9.,eE+-]+$/', $selector['value'])) {
+        continue;
+    }
+    $rectangles[] = $annotation;
+}
+$annotations = $rectangles;
+
 // Set an inputName to include markup used for editing annoations.
 $isEdit = isset($inputName);
 $imageAlt = $imageAlt ?? '';
